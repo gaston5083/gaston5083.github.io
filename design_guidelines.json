@@ -1,0 +1,106 @@
+{
+  "theme": "dark",
+  "archetype": "Electric & Neon / High-Contrast Swiss",
+  "colors": {
+    "background": "#000000",
+    "surface": "#121212",
+    "surface_hover": "#1A1A1A",
+    "primary": "#06B6D4",
+    "primary_hover": "#0891B2",
+    "secondary": "#FACC15",
+    "secondary_hover": "#EAB308",
+    "text_primary": "#FFFFFF",
+    "text_secondary": "#A1A1AA",
+    "border": "#27272A",
+    "border_focus": "#06B6D4",
+    "whatsapp": "#25D366"
+  },
+  "typography": {
+    "headings": {
+      "family": "Outfit",
+      "style": "uppercase, tracking-tighter, font-bold"
+    },
+    "body": {
+      "family": "Work Sans",
+      "style": "tracking-normal, font-normal"
+    },
+    "mono": {
+      "family": "IBM Plex Mono",
+      "style": "tracking-widest, uppercase, text-xs"
+    }
+  },
+  "layout": {
+    "grid": "Bento-style grid for products. Use gap-6 or gap-8. Sharp corners or very subtle rounding (rounded-sm).",
+    "spacing": "Generous padding (p-8, p-12) to give the stark contrast room to breathe. Use p-4 for smaller cards.",
+    "containers": "Use border-collapse or pure 1px solid borders to create an industrial print-shop look. Negative space is essential."
+  },
+  "components": {
+    "cards": "Flat background, 1px subtle border. On hover: border color shifts to cyan or yellow, slight lift (-translate-y-1).",
+    "buttons": "Square or rounded-sm. Primary CTA in Cyan with black text. Secondary CTA with border only.",
+    "navigation": "Glassmorphism header (bg-black/80 backdrop-blur-md) with logo on left, links in center, cart icon on right.",
+    "cart_drawer": "Shadcn Sheet component. Dark background, clear typography.",
+    "admin_dashboard": "Sidebar layout. Use Shadcn tables. Dense data view with IBM Plex Mono for IDs and prices.",
+    "floating_whatsapp": "Fixed bottom-right button using the whatsapp color (#25D366) and an icon."
+  },
+  "motion": {
+    "hover": "Transition border-color and transform (0.2s ease).",
+    "entrance": "Staggered fade-in for product grid using framer-motion.",
+    "microinteractions": "Button scale down slightly on click (active:scale-95)."
+  },
+  "media": {
+    "logo": "https://customer-assets.emergentagent.com/job_mercado-carrito/artifacts/szus8yuh_image.png",
+    "images": [
+      {
+        "category": "hero_background",
+        "url": "https://images.unsplash.com/photo-1652341124412-c934d9f65443",
+        "description": "Abstract neon cyan and yellow light trails"
+      },
+      {
+        "category": "hero_graphic",
+        "url": "https://images.pexels.com/photos/36559330/pexels-photo-36559330.jpeg",
+        "description": "Industrial printing press rollers, fits the print shop theme perfectly"
+      },
+      {
+        "category": "product_3d_printing",
+        "url": "https://images.pexels.com/photos/20552673/pexels-photo-20552673.jpeg",
+        "description": "3D printer in action producing a prototype"
+      },
+      {
+        "category": "product_business_cards",
+        "url": "https://images.unsplash.com/photo-1624567881801-a5a85867d990",
+        "description": "Premium white business cards mockup on dark surface"
+      },
+      {
+        "category": "product_stickers_vinyl",
+        "url": "https://images.unsplash.com/photo-1773904215704-139e9ff8c894",
+        "description": "Colorful stickers/vinyl being printed or cut"
+      },
+      {
+        "category": "product_large_format",
+        "url": "https://images.pexels.com/photos/20042067/pexels-photo-20042067.jpeg",
+        "description": "Close-up of a large format modern printing machine"
+      },
+      {
+        "category": "product_photo_printing",
+        "url": "https://images.pexels.com/photos/9219062/pexels-photo-9219062.jpeg",
+        "description": "Person holding and sorting printed photographs"
+      },
+      {
+        "category": "product_flyers",
+        "url": "https://images.unsplash.com/photo-1635873810723-faf3d8505491",
+        "description": "Printed flyers on a yellow contrasting background"
+      }
+    ]
+  },
+  "instructions_to_main_agent": [
+    "Ensure all components use the dark theme by default, hardcoding 'bg-black' or 'bg-[#000000]' as the root background.",
+    "Implement the shopping cart using a global state (e.g., Context API or Zustand) so the floating 'Add to Cart' button updates the cart universally.",
+    "Use Phosphor Icons, Lucide-React or Heroicons for all icons, keeping a consistent 1.5 stroke width.",
+    "Integrate the WhatsApp link dynamically formatting the cart contents into a URL-encoded string: 'https://wa.me/1125352185?text=...'",
+    "Add data-testid attributes to all buttons, links, and forms.",
+    "For the UI components (cards, buttons), use crisp 1px borders with border-white/10 to give it a technical, precision-driven 'Print Shop' vibe rather than soft shadows.",
+    "For Mercado Pago integration, just prepare the checkout button to trigger the API flow (mocked if necessary) but prioritize the UI layout.",
+    "The Hero section should use the abstract neon image with a dark overlay (bg-black/70) to ensure the Outfit typography and cyan/yellow accents pop.",
+    "Do NOT use generic fonts for headings. Stick to Outfit for headers, Work Sans for body, and IBM Plex Mono for technical details like prices and dimensions."
+  ]
+}
